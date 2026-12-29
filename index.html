@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hua Qiao Acupuncture Center | Traditional Chinese Medicine in Dubai</title>
+    <meta name="description" content="Authentic Traditional Chinese Medicine, Acupuncture, Cupping, Blood-Cupping, and Herbal Conditioning in China Cluster, International City, Dubai, UAE.">
+
+    <!-- Performance: Preconnect & Preload for faster image/logo loading -->
+    <link rel="dns-prefetch" href="https://i.ibb.co">
+    <link rel="preconnect" href="https://i.ibb.co" crossorigin>
+    <link rel="dns-prefetch" href="https://flagcdn.com">
+    <link rel="preconnect" href="https://flagcdn.com" crossorigin>
+    <link rel="preload" as="image" href="https://i.ibb.co/fdXBsdmV/Logo-farany-2.png" fetchpriority="high">
+    <link rel="preload" as="image" href="https://i.ibb.co/GvxNXMBc/Accueil-moderne-du-Centre-d-acupuncture-Hua-Qiao.png" fetchpriority="high">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Playfair Display (Headings) & Plus Jakarta Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons for crisp, serene vector icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Flatpickr Date Picker (forced English locale for calendar) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: {
+                            50: '#FDFBF7',
+                            100: '#F9F6F0',
+                            200: '#EFE9DD',
+                            300: '#E3D9C6',
+                        },
+                        jade: {
+                            950: '#0D1F1A',
+                            900: '#16352C',
+                            800: '#1E463A',
+                            700: '#2A5C4D',
+                            600: '#397563',
+                            100: '#E4EFEA',
+                        },
+                        gold: {
+                            300: '#E2CE9F',
+                            400: '#D4B97E',
+                            500: '#C5A467',
+                            600: '#A68342',
+                        },
+                        charcoal: {
+                            900: '#1F2422',
+                            700: '#404844',
+                            500: '#67716C',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 22px 45px -15px rgba(22, 53, 44, 0.12)',
+                        'card': '0 12px 32px -12px rgba(22, 53, 44, 0.08)',
+                        'glow': '0 0 28px rgba(197, 164, 103, 0.28)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Serene TCM Scroll Reveal Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+            will-change: opacity, transform;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Stagger delays for grid cards */
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+        .delay-400 { transition-delay: 400ms; }
+        .delay-500 { transition-delay: 500ms; }
+
+        /* Zen Breathing Ambient Glow (Qi Flow effect) */
+        @keyframes breathe {
+            0%, 100% {
+                transform: scale(1) translate(0, 0);
+                opacity: 0.45;
+            }
+            50% {
+                transform: scale(1.12) translate(-12px, 10px);
+                opacity: 0.72;
+            }
+        }
+        .animate-breathe {
+            animation: breathe 9s ease-in-out infinite;
+        }
+        .animate-breathe-slow {
+            animation: breathe 13s ease-in-out infinite reverse;
+        }
+
+        /* Gentle Floating Animation for cards & accents */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-7px); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        /* Subtle Pulse Ring for WhatsApp CTA */
+        @keyframes pulse-ring {
+            0% { transform: scale(1); opacity: 0.65; }
+            70%, 100% { transform: scale(1.22); opacity: 0; }
+        }
+        .whatsapp-pulse::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 9999px;
+            background-color: #25D366;
+            z-index: -1;
+            animation: pulse-ring 2.6s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+        }
+
+        /* Delicate gold underline hover effect for nav links */
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1.5px;
+            bottom: -4px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #C5A467;
+            transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Treatment Card Smooth Lift & Shine */
+        .treatment-card {
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease, border-color 0.45s ease;
+        }
+        .treatment-card:hover {
+            transform: translateY(-6px);
+        }
+        .treatment-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(120deg, transparent, rgba(197, 164, 103, 0.08), transparent);
+            transition: left 0.75s ease;
+            pointer-events: none;
+        }
+        .treatment-card:hover::before {
+            left: 140%;
+        }
+
+        /* Header scroll transition */
+        header.scrolled {
+            background-color: rgba(253, 251, 247, 0.96);
+            box-shadow: 0 8px 30px -15px rgba(22, 53, 44, 0.14);
+        }
+
+        /* Scroll Progress Bar */
+        #scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2.5px;
+            width: 0%;
+            background: linear-gradient(90deg, #16352C, #C5A467, #D4B97E);
+            z-index: 60;
+            transition: width 0.1s linear;
+        }
+
+        /* Custom subtle scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F9F6F0;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C5A467;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #A68342;
+        }
+
+        /* Lining & Tabular Numerals so numbers align cleanly (no Playfair baseline offset) */
+        body, h1, h2, h3, h4, p, span, a, select, input {
+            font-variant-numeric: lining-nums tabular-nums;
+        }
+        .font-serif {
+            font-variant-numeric: lining-nums tabular-nums;
+        }
+
+        /* "Explore Our Service" inspired sweep & arrow button effect */
+        .btn-sweep {
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            transition: color 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.45s ease, transform 0.35s ease, box-shadow 0.35s ease;
+        }
+        .btn-sweep::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background-color: #16352C;
+            z-index: -1;
+            transition: left 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .btn-sweep:hover {
+            color: #FDFBF7;
+            border-color: #16352C;
+            transform: translateY(-2px);
+            box-shadow: 0 14px 28px -10px rgba(22, 53, 44, 0.28);
+        }
+        .btn-sweep:hover::before {
+            left: 0;
+        }
+
+        .btn-sweep-gold::before {
+            background-color: #C5A467;
+        }
+        .btn-sweep-gold:hover {
+            color: #0D1F1A;
+            border-color: #C5A467;
+            box-shadow: 0 14px 28px -10px rgba(197, 164, 103, 0.45);
+        }
+
+        /* Glowing effect for "Continue to WhatsApp Confirmation" button */
+        @keyframes glow-pulse {
+            0%, 100% {
+                box-shadow: 0 0 12px rgba(197, 164, 103, 0.35), 0 8px 20px -6px rgba(22, 53, 44, 0.45);
+            }
+            50% {
+                box-shadow: 0 0 26px rgba(197, 164, 103, 0.72), 0 12px 28px -6px rgba(22, 53, 44, 0.55);
+            }
+        }
+        .btn-glow {
+            position: relative;
+            animation: glow-pulse 2.8s ease-in-out infinite;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+        .btn-glow:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 32px rgba(197, 164, 103, 0.85), 0 14px 30px -6px rgba(22, 53, 44, 0.6);
+        }
+
+        /* --- EMMER EMPOWER "EXPLORE OUR SERVICES" BUTTON STYLE (Jade Green & Golden Yellow) --- */
+        .btn-fancy {
+            background: linear-gradient(135deg, #16352C 0%, #2A5C4D 55%, #C5A467 100%);
+            color: #FDFBF7 !important;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            cursor: pointer;
+            border: none;
+        }
+        .btn-fancy:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px -10px rgba(197, 164, 103, 0.45);
+        }
+
+        .btn-with-glow {
+            position: relative;
+            isolation: isolate;
+        }
+        .btn-with-glow::before {
+            content: '';
+            position: absolute;
+            inset: -1px;
+            z-index: -1;
+            border-radius: inherit;
+            padding: 2px;
+            background: linear-gradient(90deg, #C5A467, #E2CE9F, #16352C, #2A5C4D, #C5A467);
+            background-size: 300% 100%;
+            animation: borderGlowAnim 3s linear infinite;
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            opacity: 0.85;
+        }
+        .btn-with-glow::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+            border-radius: inherit;
+            background: linear-gradient(90deg, #C5A467, #E2CE9F, #16352C, #2A5C4D, #C5A467);
+            background-size: 300% 100%;
+            animation: borderGlowAnim 3s linear infinite;
+            filter: blur(10px);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .btn-with-glow:hover::after {
+            opacity: 0.65;
+        }
+        @keyframes borderGlowAnim {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+</head>
+<body class="bg-ivory-100 text-charcoal-900 font-sans antialiased selection:bg-jade-900 selection:text-ivory-50 overflow-x-hidden">
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- ==================== NAVIGATION BAR ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-ivory-50/85 backdrop-blur-md border-b border-ivory-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-24 sm:h-28">
+                
+                <!-- Clinic Logo & Name -->
+                <a href="#home" class="flex items-center gap-4 group">
+                    <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden bg-jade-900 border-2 border-gold-400/40 shadow-md shrink-0 flex items-center justify-center relative">
+                        <img
+                            src="https://i.ibb.co/fdXBsdmV/Logo-farany-2.png"
+                            alt="Hua Qiao Acupuncture Center Logo"
+                            referrerpolicy="no-referrer"
+                            loading="eager"
+                            decoding="async"
+                            fetchpriority="high"
+                            class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
+                            onerror="this.onerror=null; this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                        >
+                        <div class="hidden w-full h-full flex items-center justify-center text-gold-400">
+                            <svg class="w-9 h-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 3c-2.5 3.5-4 7-4 10a4 4 0 0 0 8 0c0-3-1.5-6.5-4-10z"/>
+                                <path d="M12 17c-4.5 0-8-2.5-9-6 3 0 5.5 1 7 3"/>
+                                <path d="M12 17c4.5 0 8-2.5 9-6-3 0-5.5 1-7 3"/>
+                                <line x1="12" y1="17" x2="12" y2="21"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-jade-900 leading-none">Hua Qiao</span>
+                        <span class="text-xs sm:text-sm uppercase tracking-[0.22em] text-gold-600 font-medium mt-1.5">Acupuncture Center</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#about" class="nav-link text-base lg:text-lg font-medium text-charcoal-700 hover:text-jade-900 transition-colors">About Us</a>
+                    <a href="#treatments" class="nav-link text-base lg:text-lg font-medium text-charcoal-700 hover:text-jade-900 transition-colors">Treatments</a>
+                    <a href="#testimonials" class="nav-link text-base lg:text-lg font-medium text-charcoal-700 hover:text-jade-900 transition-colors">Testimonials</a>
+                    <a href="#booking" class="nav-link text-base lg:text-lg font-medium text-charcoal-700 hover:text-jade-900 transition-colors">Book</a>
+                    <a href="#location" class="nav-link text-base lg:text-lg font-medium text-charcoal-700 hover:text-jade-900 transition-colors">Location</a>
+                </nav>
+
+                <!-- Desktop CTA Button -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="#booking" class="btn-fancy btn-with-glow px-6 py-2.5 rounded-full text-sm shadow-sm">
+                        <i data-lucide="phone-call" class="w-4 h-4 text-gold-300"></i>
+                        Contact Us
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Toggle Button -->
+                <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-jade-900 hover:bg-ivory-200 transition-colors">
+                    <i data-lucide="menu" id="menu-icon-open" class="w-6 h-6"></i>
+                    <i data-lucide="x" id="menu-icon-close" class="w-6 h-6 hidden"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-ivory-50/95 backdrop-blur-md border-b border-ivory-200 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#about" class="mobile-link block px-4 py-3 rounded-xl text-lg font-medium text-charcoal-900 hover:bg-ivory-200/70 transition-colors">About Us</a>
+            <a href="#treatments" class="mobile-link block px-4 py-3 rounded-xl text-lg font-medium text-charcoal-900 hover:bg-ivory-200/70 transition-colors">Treatments</a>
+            <a href="#testimonials" class="mobile-link block px-4 py-3 rounded-xl text-lg font-medium text-charcoal-900 hover:bg-ivory-200/70 transition-colors">Testimonials</a>
+            <a href="#booking" class="mobile-link block px-4 py-3 rounded-xl text-lg font-medium text-charcoal-900 hover:bg-ivory-200/70 transition-colors">Book Appointment</a>
+            <a href="#location" class="mobile-link block px-4 py-3 rounded-xl text-lg font-medium text-charcoal-900 hover:bg-ivory-200/70 transition-colors">Location</a>
+            <div class="pt-3 px-4">
+                <a href="#booking" class="mobile-link btn-fancy btn-with-glow flex items-center justify-center gap-2 w-full py-3.5 rounded-full text-sm">
+                    <i data-lucide="phone-call" class="w-4 h-4 text-gold-300"></i>
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-44 lg:pb-32 overflow-hidden">
+        <!-- Ambient Qi Breathing Gradients -->
+        <div class="absolute top-16 right-[-10%] w-96 h-96 lg:w-[640px] lg:h-[640px] rounded-full bg-jade-100/60 blur-3xl -z-10 pointer-events-none animate-breathe"></div>
+        <div class="absolute bottom-0 left-[-6%] w-80 h-80 lg:w-96 lg:h-96 rounded-full bg-gold-400/15 blur-3xl -z-10 pointer-events-none animate-breathe-slow"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                
+                <!-- Hero Left Text Content -->
+                <div class="lg:col-span-6 space-y-8 reveal active">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-jade-100 border border-jade-900/10 text-jade-900 text-xs uppercase tracking-[0.18em] font-semibold shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-gold-500 animate-pulse"></span>
+                        China Cluster D04 • International City, Dubai
+                    </div>
+                    
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-medium text-jade-950 leading-[1.12] tracking-tight">
+                        Promote Traditional<br>
+                        <span class="italic text-jade-800 font-normal">TCM Culture.</span>
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-charcoal-700 leading-relaxed max-w-xl">
+                        Experience authentic Acupuncture, Cupping Therapy (Hijama), Herbal Conditioning, and holistic wellness at <strong class="font-semibold text-jade-900">Hua Qiao Acupuncture Center</strong> in International City, Dubai. <span class="text-jade-900 font-medium">Complimentary initial consultation</span> to accurately diagnose your condition and recommend the most suitable treatment plan.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#booking" class="btn-fancy btn-with-glow group px-8 py-4 rounded-2xl text-sm sm:text-base shadow-2xl">
+                            Schedule Consultation
+                            <i data-lucide="arrow-right" class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1"></i>
+                        </a>
+                        <a href="#treatments" class="btn-sweep group inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-transparent border border-jade-900/35 text-jade-900 text-sm sm:text-base font-medium">
+                            Explore Services
+                            <i data-lucide="arrow-up-right" class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"></i>
+                        </a>
+                    </div>
+
+                    <!-- Subtle Trust Indicators -->
+                    <div class="grid grid-cols-3 gap-6 pt-6 border-t border-ivory-200">
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl text-jade-900 font-semibold">TCM</p>
+                            <p class="text-xs sm:text-sm text-charcoal-500 mt-1">Authentic Therapies</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl text-jade-900 font-semibold">100%</p>
+                            <p class="text-xs sm:text-sm text-charcoal-500 mt-1">Sterile Single-Use</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl text-jade-900 font-semibold">D04</p>
+                            <p class="text-xs sm:text-sm text-charcoal-500 mt-1">Shop 08-09, China Cluster</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Right Visual Frame -->
+                <div class="lg:col-span-6 reveal active delay-200">
+                    <div class="relative mx-auto max-w-lg lg:max-w-none">
+                        <div class="absolute -inset-3 sm:-inset-4 rounded-3xl border border-gold-500/40 -z-10 translate-x-2 translate-y-2 transition-transform duration-700"></div>
+                        <div class="aspect-[4/3] rounded-2xl overflow-hidden shadow-soft bg-ivory-200 relative group">
+                            <img 
+                                src="https://i.ibb.co/GvxNXMBc/Accueil-moderne-du-Centre-d-acupuncture-Hua-Qiao.png" 
+                                alt="Accueil moderne du Centre d'acupuncture Hua Qiao" 
+                                referrerpolicy="no-referrer"
+                                loading="eager"
+                                decoding="async"
+                                fetchpriority="high"
+                                class="w-full h-full object-cover object-center opacity-100 group-hover:scale-105 transition-transform duration-[1500ms] ease-out"
+                                onerror="this.onerror=null; this.src='https://placehold.co/1200x900/16352C/D4B97E?text=Hua+Qiao+Acupuncture+Center';"
+                            >
+                            <!-- Floating Info Card with Zen Float -->
+                            <div class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-auto sm:max-w-xs bg-ivory-50/95 backdrop-blur-md p-4 sm:p-5 rounded-xl shadow-lg border border-ivory-200 animate-float">
+                                <div class="flex items-start gap-3">
+                                    <div class="p-2.5 rounded-lg bg-jade-100 text-jade-900">
+                                        <i data-lucide="phone-call" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <p class="font-serif text-sm font-semibold text-jade-900">Direct Booking Line</p>
+                                        <a href="tel:+971559245661" class="text-xs text-gold-600 font-semibold mt-1 block hover:underline">+971 55 924 5661</a>
+                                        <p class="text-xs text-charcoal-500 mt-0.5">Shop 08-09, D04, China Cluster</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT / PHILOSOPHY SECTION ==================== -->
+    <section id="about" class="py-20 lg:py-28 bg-ivory-50 border-y border-ivory-200 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+                
+                <!-- Left Image Grid -->
+                <div class="lg:col-span-5 reveal">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <div class="overflow-hidden rounded-2xl shadow-card">
+                                <img 
+                                    src="https://i.ibb.co/Jjz7FP7b/Soin-d-acupuncture-sur-le-dos.png" 
+                                    alt="Soin d'acupuncture sur le dos" 
+                                    referrerpolicy="no-referrer"
+                                    loading="lazy"
+                                    decoding="async"
+                                    class="w-full h-56 sm:h-64 object-cover hover:scale-105 transition-transform duration-700"
+                                    onerror="this.onerror=null; this.src='https://placehold.co/600x700/EFE9DD/16352C?text=Acupuncture+Care';"
+                                >
+                            </div>
+                            <div class="bg-jade-900 text-ivory-50 p-6 rounded-2xl shadow-card">
+                                <p class="font-serif text-lg italic text-gold-400">“Where there is free flow, there is no pain.”</p>
+                                <p class="text-xs uppercase tracking-widest text-ivory-200/80 mt-3">— Ancient TCM Proverb</p>
+                            </div>
+                        </div>
+                        <div class="pt-8 space-y-4">
+                            <div class="bg-ivory-200/60 p-6 rounded-2xl border border-ivory-300/60 shadow-sm hover:border-gold-500/40 transition-colors">
+                                <i data-lucide="shield-check" class="w-7 h-7 text-jade-900 mb-3"></i>
+                                <p class="font-serif text-base font-semibold text-jade-900">Hygiene First</p>
+                                <p class="text-xs text-charcoal-700 mt-1 leading-relaxed">Single-use sterile materials and calm private rooms in China Cluster, Dubai.</p>
+                            </div>
+                            <div class="overflow-hidden rounded-2xl shadow-card">
+                                <img 
+                                    src="https://i.ibb.co/xqMz5bfb/Nature-morte-de-m-decine-chinoise-traditionnelle.png" 
+                                    alt="Nature morte de médecine chinoise traditionnelle" 
+                                    referrerpolicy="no-referrer"
+                                    loading="lazy"
+                                    decoding="async"
+                                    class="w-full h-56 sm:h-64 object-cover hover:scale-105 transition-transform duration-700"
+                                    onerror="this.onerror=null; this.src='https://placehold.co/600x700/E4EFEA/16352C?text=Traditional+Chinese+Medicine';"
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Philosophy Text -->
+                <div class="lg:col-span-7 space-y-6 reveal delay-200">
+                    <span class="text-xs uppercase tracking-[0.22em] text-gold-600 font-semibold">Our Philosophy</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-jade-950 leading-tight">
+                        Ancient Healing Wisdom,<br>Refined for Modern Living
+                    </h2>
+                    <p class="text-charcoal-700 leading-relaxed text-base sm:text-lg">
+                        Located in the heart of International City (China Cluster, D04), <strong class="font-semibold text-jade-900">Hua Qiao Acupuncture Center</strong> brings together classic Traditional Chinese Medicine and attentive wellness care.
+                    </p>
+                    <p class="text-charcoal-700 leading-relaxed">
+                        Whether you are seeking relief from neck, shoulder, back, or leg tension, deep relaxation through cupping and Gua Sha, or personalized herbal conditioning and facial care, our treatments are tailored to help restore your natural balance.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-6 pt-4">
+                        <div class="flex items-start gap-4 group">
+                            <div class="w-11 h-11 rounded-full bg-jade-100 flex items-center justify-center text-jade-900 shrink-0 group-hover:bg-jade-900 group-hover:text-gold-400 transition-colors duration-300">
+                                <i data-lucide="leaf" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-serif text-lg font-medium text-jade-900">Holistic Body Care</h3>
+                                <p class="text-sm text-charcoal-500 mt-1">Acupuncture, Herbal Conditioning, Cupping, Hijama & Gua Sha.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 group">
+                            <div class="w-11 h-11 rounded-full bg-jade-100 flex items-center justify-center text-jade-900 shrink-0 group-hover:bg-jade-900 group-hover:text-gold-400 transition-colors duration-300">
+                                <i data-lucide="sparkles" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-serif text-lg font-medium text-jade-900">Aesthetic & Wellness</h3>
+                                <p class="text-sm text-charcoal-500 mt-1">Facial care, spot & acne care, wart removal, and body management.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DEDICATED FREE & PRIVATE CONSULTATION SECTION ==================== -->
+    <section id="private-consultation" class="py-20 lg:py-24 bg-jade-950 text-ivory-50 relative overflow-hidden">
+        <!-- Ambient subtle glows -->
+        <div class="absolute top-0 left-1/4 w-96 h-96 rounded-full bg-gold-500/10 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 right-1/4 w-96 h-96 rounded-full bg-jade-700/20 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-500/15 border border-gold-400/35 text-gold-300 text-xs uppercase tracking-[0.2em] font-semibold mb-4">
+                    <i data-lucide="shield-check" class="w-4 h-4"></i>
+                    100% Free &amp; Strictly Private
+                </div>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-ivory-50 leading-tight">
+                    Your Initial Consultation Is Always Complimentary &amp; Confidential
+                </h2>
+                <p class="text-ivory-200/80 mt-5 text-base sm:text-lg leading-relaxed">
+                    Before beginning any treatment, we invite you to a calm, one-on-one private consultation at <strong class="text-gold-300 font-medium">Hua Qiao Acupuncture Center</strong>—at zero cost and with no obligation.
+                </p>
+            </div>
+
+            <!-- Featured Large Consultation Image -->
+            <div class="max-w-4xl mx-auto mb-14 reveal delay-100">
+                <div class="relative rounded-3xl overflow-hidden border-2 border-gold-400/35 shadow-soft bg-jade-900">
+                    <img
+                        src="https://i.ibb.co/LD3bnrxj/rdv.jpg"
+                        alt="Private Free Consultation at Hua Qiao Acupuncture Center"
+                        referrerpolicy="no-referrer"
+                        loading="lazy"
+                        decoding="async"
+                        class="w-full h-auto max-h-[540px] object-cover object-center transition-transform duration-700 hover:scale-[1.02]"
+                        onerror="this.onerror=null; this.src='https://placehold.co/1200x700/16352C/D4B97E?text=Free+Private+Consultation';"
+                    >
+                </div>
+            </div>
+
+            <!-- 3 Key Promises Grid -->
+            <div class="grid md:grid-cols-3 gap-6 lg:gap-8 reveal delay-100">
+                <!-- Promise 1: Completely Free -->
+                <div class="bg-jade-900/70 backdrop-blur-sm border border-gold-400/20 rounded-2xl p-8 hover:border-gold-400/50 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-5">
+                        <i data-lucide="sparkles" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-medium text-ivory-50 mb-3">100% Free Diagnosis</h3>
+                    <p class="text-sm text-ivory-200/75 leading-relaxed">
+                        Enjoy a complimentary Traditional Chinese Medicine assessment (pulse, tongue &amp; meridian evaluation) to clearly understand your needs before deciding on any therapy.
+                    </p>
+                </div>
+
+                <!-- Promise 2: Strictly Private -->
+                <div class="bg-jade-900/70 backdrop-blur-sm border border-gold-400/20 rounded-2xl p-8 hover:border-gold-400/50 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-5">
+                        <i data-lucide="lock" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-medium text-ivory-50 mb-3">Private Suite &amp; Discretion</h3>
+                    <p class="text-sm text-ivory-200/75 leading-relaxed">
+                        Every consultation takes place in a quiet, private room. Your personal health history, concerns, and details remain strictly confidential at all times.
+                    </p>
+                </div>
+
+                <!-- Promise 3: Personalized Plan -->
+                <div class="bg-jade-900/70 backdrop-blur-sm border border-gold-400/20 rounded-2xl p-8 hover:border-gold-400/50 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-5">
+                        <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-medium text-ivory-50 mb-3">No Obligation, Clear Guidance</h3>
+                    <p class="text-sm text-ivory-200/75 leading-relaxed">
+                        Receive honest, tailored recommendations suited to your body and goals—whether acupuncture, cupping, Hijama, or herbal conditioning—with complete transparency.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Action CTA -->
+            <div class="text-center mt-12 reveal delay-200">
+                <a href="#booking" class="btn-fancy btn-with-glow inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl text-sm sm:text-base shadow-2xl">
+                    Claim Your Free Private Consultation
+                    <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TREATMENTS / SERVICES SECTION ==================== -->
+    <section id="treatments" class="py-20 lg:py-28 bg-ivory-100 border-t border-ivory-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-xs uppercase tracking-[0.22em] text-gold-600 font-semibold">Our Specialties</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-jade-950 mt-3 leading-tight">
+                    Traditional TCM Treatments
+                </h2>
+                <p class="text-charcoal-700 mt-4 text-base sm:text-lg leading-relaxed">
+                    Discover our curated therapies designed to relieve pain, restore circulation, detoxify the body, and support your long-term vitality.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1: Acupuncture -->
+                <article class="treatment-card bg-ivory-50 rounded-2xl border border-ivory-200 shadow-card flex flex-col reveal">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-ivory-200">
+                        <img
+                            src="https://i.ibb.co/NnTbwwMm/acu.jpg"
+                            alt="Acupuncture treatment at Hua Qiao Acupuncture Center"
+                            referrerpolicy="no-referrer"
+                            loading="lazy"
+                            decoding="async"
+                            class="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-105"
+                            onerror="this.onerror=null; this.src='https://placehold.co/800x600/16352C/D4B97E?text=Acupuncture';"
+                        >
+                    </div>
+                    <div class="p-6 sm:p-7 flex flex-col flex-grow">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-[11px] uppercase tracking-[0.18em] font-semibold text-gold-600">Meridian Therapy</span>
+                            <i data-lucide="sparkles" class="w-4 h-4 text-jade-700"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-medium text-jade-950 mb-2">Acupuncture</h3>
+                        <p class="text-sm text-charcoal-700 leading-relaxed flex-grow">
+                            Precision sterile needle therapy to stimulate meridian points, ease back &amp; joint pain, relieve migraines, reduce stress, and rebalance your Qi.
+                        </p>
+                        <a href="#booking" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-jade-900 hover:text-gold-600 transition-colors">
+                            Book Free Consultation <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Service 2: Herbal Conditioning -->
+                <article class="treatment-card bg-ivory-50 rounded-2xl border border-ivory-200 shadow-card flex flex-col reveal delay-100">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-ivory-200">
+                        <img
+                            src="https://i.ibb.co/sJsmKJmH/herb.jpg"
+                            alt="Traditional Chinese Herbal Conditioning"
+                            referrerpolicy="no-referrer"
+                            loading="lazy"
+                            decoding="async"
+                            class="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-105"
+                            onerror="this.onerror=null; this.src='https://placehold.co/800x600/16352C/D4B97E?text=Herbal+Conditioning';"
+                        >
+                    </div>
+                    <div class="p-6 sm:p-7 flex flex-col flex-grow">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-[11px] uppercase tracking-[0.18em] font-semibold text-gold-600">Internal Balance</span>
+                            <i data-lucide="leaf" class="w-4 h-4 text-jade-700"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-medium text-jade-950 mb-2">Herbal Conditioning</h3>
+                        <p class="text-sm text-charcoal-700 leading-relaxed flex-grow">
+                            Personalized botanical formulas tailored to your constitution to boost immunity, improve digestion, sleep quality, and overall energy.
+                        </p>
+                        <a href="#booking" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-jade-900 hover:text-gold-600 transition-colors">
+                            Book Free Consultation <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Service 3: Cupping Therapy -->
+                <article class="treatment-card bg-ivory-50 rounded-2xl border border-ivory-200 shadow-card flex flex-col reveal delay-200">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-ivory-200">
+                        <img
+                            src="https://i.ibb.co/6cmr81b5/capping.jpg"
+                            alt="Cupping Therapy Ba Guan"
+                            referrerpolicy="no-referrer"
+                            loading="lazy"
+                            decoding="async"
+                            class="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-105"
+                            onerror="this.onerror=null; this.src='https://placehold.co/800x600/16352C/D4B97E?text=Cupping+Therapy';"
+                        >
+                    </div>
+                    <div class="p-6 sm:p-7 flex flex-col flex-grow">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-[11px] uppercase tracking-[0.18em] font-semibold text-gold-600">Ba Guan</span>
+                            <i data-lucide="wind" class="w-4 h-4 text-jade-700"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-medium text-jade-950 mb-2">Cupping Therapy</h3>
+                        <p class="text-sm text-charcoal-700 leading-relaxed flex-grow">
+                            Traditional glass cupping to release deep muscle tension, boost blood circulation, alleviate shoulder and lower-back stiffness, and promote relaxation.
+                        </p>
+                        <a href="#booking" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-jade-900 hover:text-gold-600 transition-colors">
+                            Book Free Consultation <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Service 4: Blood-Cupping (Hijama) -->
+                <article class="treatment-card bg-ivory-50 rounded-2xl border border-ivory-200 shadow-card flex flex-col reveal">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-ivory-200">
+                        <img
+                            src="https://i.ibb.co/ns0DdvMB/Gemini-Generated-Image-6c9052fd80d2feb8.jpg"
+                            alt="Blood-Cupping Hijama Therapy"
+                            referrerpolicy="no-referrer"
+                            loading="lazy"
+                            decoding="async"
+                            class="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-105"
+                            onerror="this.onerror=null; this.src='https://placehold.co/800x600/16352C/D4B97E?text=Blood-Cupping+Hijama';"
+                        >
+                    </div>
+                    <div class="p-6 sm:p-7 flex flex-col flex-grow">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-[11px] uppercase tracking-[0.18em] font-semibold text-gold-600">Detox &amp; Relief</span>
+                            <i data-lucide="droplets" class="w-4 h-4 text-jade-700"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-medium text-jade-950 mb-2">Blood-Cupping (Hijama)</h3>
+                        <p class="text-sm text-charcoal-700 leading-relaxed flex-grow">
+                            Performed under strict sterile clinical conditions to clear stagnation, detoxify the body, relieve inflammation, and stimulate natural renewal.
+                        </p>
+                        <a href="#booking" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-jade-900 hover:text-gold-600 transition-colors">
+                            Book Free Consultation <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Service 5: Wart Removal -->
+                <article class="treatment-card bg-ivory-50 rounded-2xl border border-ivory-200 shadow-card flex flex-col reveal delay-100">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-ivory-200">
+                        <img
+                            src="https://i.ibb.co/Fbz1LC4P/Peau.jpg"
+                            alt="Targeted Wart Removal Treatment"
+                            referrerpolicy="no-referrer"
+                            loading="lazy"
+                            decoding="async"
+                            class="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-105"
+                            onerror="this.onerror=null; this.src='https://placehold.co/800x600/16352C/D4B97E?text=Wart+Removal';"
+                        >
+                    </div>
+                    <div class="p-6 sm:p-7 flex flex-col flex-grow">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-[11px] uppercase tracking-[0.18em] font-semibold text-gold-600">Skin Care</span>
+                            <i data-lucide="shield" class="w-4 h-4 text-jade-700"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-medium text-jade-950 mb-2">Wart Removal</h3>
+                        <p class="text-sm text-charcoal-700 leading-relaxed flex-grow">
+                            Gentle, targeted clinical care to safely remove unwanted warts and support healthy, smooth skin recovery with minimal discomfort.
+                        </p>
+                        <a href="#booking" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-jade-900 hover:text-gold-600 transition-colors">
+                            Book Free Consultation <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Service 6: Intimate Wellness Care -->
+                <article class="treatment-card bg-ivory-50 rounded-2xl border border-ivory-200 shadow-card flex flex-col reveal delay-200">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-ivory-200">
+                        <img
+                            src="https://i.ibb.co/4ZmMJSZf/Soin-bien-tre-f-minin-en-clinique-TCM.png"
+                            alt="Intimate Wellness Care in private TCM clinic"
+                            referrerpolicy="no-referrer"
+                            loading="lazy"
+                            decoding="async"
+                            class="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-105"
+                            onerror="this.onerror=null; this.src='https://placehold.co/800x600/16352C/D4B97E?text=Intimate+Wellness+Care';"
+                        >
+                    </div>
+                    <div class="p-6 sm:p-7 flex flex-col flex-grow">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-[11px] uppercase tracking-[0.18em] font-semibold text-gold-600">Discreet &amp; Private</span>
+                            <i data-lucide="heart" class="w-4 h-4 text-jade-700"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-medium text-jade-950 mb-2">Intimate Wellness Care</h3>
+                        <p class="text-sm text-charcoal-700 leading-relaxed flex-grow">
+                            Confidential, holistic TCM support tailored to hormonal balance, vitality, and intimate well-being in a calm, respectful environment.
+                        </p>
+                        <a href="#booking" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-jade-900 hover:text-gold-600 transition-colors">
+                            Book Free Consultation <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS SECTION ==================== -->
+    <section id="testimonials" class="py-20 lg:py-28 bg-ivory-50 border-t border-ivory-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-xs uppercase tracking-[0.22em] text-gold-600 font-semibold">Patient Stories</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-jade-950 mt-3 leading-tight">
+                    Trusted by Our Community
+                </h2>
+                <p class="text-charcoal-700 mt-4 text-base sm:text-lg leading-relaxed">
+                    Read what our patients in International City and across Dubai say about their healing experience at Hua Qiao.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Review 1 -->
+                <div class="bg-ivory-100 rounded-2xl p-8 border border-ivory-200 shadow-card reveal">
+                    <div class="flex gap-1 text-gold-500 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-sm sm:text-base text-charcoal-700 italic leading-relaxed">
+                        "After months of chronic lower back pain, just three acupuncture and cupping sessions here made an incredible difference. Very clean, calm, and professional."
+                    </p>
+                    <div class="mt-6 pt-5 border-t border-ivory-200">
+                        <p class="font-serif text-base font-semibold text-jade-900">Tariq A.</p>
+                        <p class="text-xs text-charcoal-500 mt-0.5">International City, Dubai</p>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-ivory-100 rounded-2xl p-8 border border-ivory-200 shadow-card reveal delay-100">
+                    <div class="flex gap-1 text-gold-500 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-sm sm:text-base text-charcoal-700 italic leading-relaxed">
+                        "The free initial consultation was so thorough and private. They took the time to listen and explain everything before starting my herbal conditioning plan."
+                    </p>
+                    <div class="mt-6 pt-5 border-t border-ivory-200">
+                        <p class="font-serif text-base font-semibold text-jade-900">Mei L.</p>
+                        <p class="text-xs text-charcoal-500 mt-0.5">Silicon Oasis, Dubai</p>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-ivory-100 rounded-2xl p-8 border border-ivory-200 shadow-card reveal delay-200">
+                    <div class="flex gap-1 text-gold-500 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-sm sm:text-base text-charcoal-700 italic leading-relaxed">
+                        "Best Hijama and cupping experience in Dubai. Everything is strictly sterile, the room is peaceful, and I felt lighter and energized right after."
+                    </p>
+                    <div class="mt-6 pt-5 border-t border-ivory-200">
+                        <p class="font-serif text-base font-semibold text-jade-900">Sarah K.</p>
+                        <p class="text-xs text-charcoal-500 mt-0.5">Mirdif, Dubai</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== APPOINTMENT BOOKING SECTION ==================== -->
+    <section id="booking" class="py-20 lg:py-28 bg-ivory-50 border-t border-ivory-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-ivory-100 rounded-3xl shadow-soft border border-ivory-200 overflow-hidden grid lg:grid-cols-12 reveal">
+                
+                <!-- Left Info Panel -->
+                <div class="lg:col-span-5 bg-jade-900 text-ivory-50 p-8 sm:p-12 flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute -bottom-16 -right-16 w-56 h-56 rounded-full bg-gold-500/10 blur-2xl pointer-events-none"></div>
+                    <div class="relative z-10">
+                        <span class="text-xs uppercase tracking-[0.22em] text-gold-400 font-semibold">Begin Your Journey</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-medium mt-3 leading-tight">
+                            Reserve Your Private Consultation
+                        </h2>
+                        <div class="inline-flex items-center gap-2 mt-4 px-3.5 py-1.5 rounded-full bg-gold-500/20 border border-gold-400/40 text-gold-300 text-xs font-semibold tracking-wide">
+                            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                            Free Initial Consultation &amp; Diagnosis
+                        </div>
+                        <p class="text-ivory-200/80 text-sm sm:text-base mt-4 leading-relaxed">
+                            Our initial consultation is <strong class="text-ivory-50 font-medium">100% free</strong> to carefully understand your condition and recommend the treatment best suited to your needs. Select your preferred time below and send your request via WhatsApp for the fastest confirmation.
+                        </p>
+                    </div>
+
+                    <div class="space-y-5 mt-10 pt-8 border-t border-ivory-200/15 relative z-10">
+                        <div class="flex items-start gap-3.5 text-sm">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-gold-400 shrink-0 mt-0.5"></i>
+                            <span>Shop 08-09, D04, China Cluster<br>International City, Dubai - U.A.E</span>
+                        </div>
+                        <div class="flex items-center gap-3.5 text-sm">
+                            <i data-lucide="phone" class="w-5 h-5 text-gold-400 shrink-0"></i>
+                            <a href="tel:+971559245661" class="hover:text-gold-400 transition-colors">+971 55 924 5661</a>
+                        </div>
+                        <div class="flex items-center gap-3.5 text-sm">
+                            <i data-lucide="mail" class="w-5 h-5 text-gold-400 shrink-0"></i>
+                            <a href="mailto:pyue125@gmail.com" class="hover:text-gold-400 transition-colors">pyue125@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Booking Form -->
+                <div class="lg:col-span-7 p-8 sm:p-12 bg-ivory-50">
+                    <form id="appointment-form" class="space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="name" class="block text-xs uppercase tracking-wider font-semibold text-charcoal-700 mb-2">Full Name</label>
+                                <input type="text" id="name" name="name" required oninvalid="this.setCustomValidity('Please fill out this field.')" oninput="this.setCustomValidity('')" placeholder="e.g. Amina Hassan" class="w-full px-4 py-3 rounded-xl bg-ivory-100 border border-ivory-300 text-charcoal-900 placeholder:text-charcoal-500/60 focus:outline-none focus:ring-2 focus:ring-jade-900/20 focus:border-jade-900 transition-all text-sm">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-xs uppercase tracking-wider font-semibold text-charcoal-700 mb-2">Phone / WhatsApp</label>
+                                <div class="flex gap-2">
+                                    <!-- Custom Flag + Dial Code Dropdown (works on Windows, macOS & Mobile) -->
+                                    <div id="country-picker" class="relative w-28 shrink-0">
+                                        <input type="hidden" id="country-code" name="country-code" value="+971">
+                                        <button type="button" id="country-picker-btn" aria-haspopup="listbox" aria-expanded="false" class="w-full h-full px-2.5 py-3 rounded-xl bg-ivory-100 border border-ivory-300 text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-jade-900/20 focus:border-jade-900 transition-all text-sm flex items-center justify-between gap-1.5">
+                                            <span class="flex items-center gap-1.5 min-w-0">
+                                                <img id="selected-flag-img" src="https://flagcdn.com/w20/ae.png" alt="Flag" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0">
+                                                <span id="selected-dial-code" class="font-medium">+971</span>
+                                            </span>
+                                            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-charcoal-500 shrink-0"></i>
+                                        </button>
+                                        <ul id="country-picker-list" role="listbox" class="hidden absolute left-0 right-0 mt-1.5 max-h-60 overflow-y-auto bg-ivory-50 border border-ivory-300 rounded-xl shadow-lg z-40 py-1 text-sm">
+                                            <li role="option" data-iso="ae" data-code="+971" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/ae.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+971</span></li>
+                                            <li role="option" data-iso="sa" data-code="+966" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/sa.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+966</span></li>
+                                            <li role="option" data-iso="qa" data-code="+974" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/qa.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+974</span></li>
+                                            <li role="option" data-iso="kw" data-code="+965" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/kw.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+965</span></li>
+                                            <li role="option" data-iso="om" data-code="+968" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/om.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+968</span></li>
+                                            <li role="option" data-iso="bh" data-code="+973" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/bh.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+973</span></li>
+                                            <li role="option" data-iso="fr" data-code="+33" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/fr.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+33</span></li>
+                                            <li role="option" data-iso="gb" data-code="+44" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/gb.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+44</span></li>
+                                            <li role="option" data-iso="us" data-code="+1" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/us.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+1</span></li>
+                                            <li role="option" data-iso="cn" data-code="+86" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/cn.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+86</span></li>
+                                            <li role="option" data-iso="in" data-code="+91" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/in.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+91</span></li>
+                                            <li role="option" data-iso="pk" data-code="+92" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/pk.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+92</span></li>
+                                            <li role="option" data-iso="ph" data-code="+63" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/ph.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+63</span></li>
+                                            <li role="option" data-iso="eg" data-code="+20" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/eg.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+20</span></li>
+                                            <li role="option" data-iso="ma" data-code="+212" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/ma.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+212</span></li>
+                                            <li role="option" data-iso="dz" data-code="+213" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/dz.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+213</span></li>
+                                            <li role="option" data-iso="tn" data-code="+216" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/tn.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+216</span></li>
+                                            <li role="option" data-iso="de" data-code="+49" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/de.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+49</span></li>
+                                            <li role="option" data-iso="it" data-code="+39" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/it.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+39</span></li>
+                                            <li role="option" data-iso="es" data-code="+34" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/es.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+34</span></li>
+                                            <li role="option" data-iso="ru" data-code="+7" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/ru.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+7</span></li>
+                                            <li role="option" data-iso="au" data-code="+61" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/au.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+61</span></li>
+                                            <li role="option" data-iso="jp" data-code="+81" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/jp.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+81</span></li>
+                                            <li role="option" data-iso="kr" data-code="+82" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/kr.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+82</span></li>
+                                            <li role="option" data-iso="za" data-code="+27" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/za.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+27</span></li>
+                                            <li role="option" data-iso="ng" data-code="+234" class="country-option flex items-center gap-2 px-3 py-2 cursor-pointer hover:bg-ivory-200/80"><img src="https://flagcdn.com/w20/ng.png" alt="" class="w-5 h-3.5 object-cover rounded-[2px] shrink-0"><span>+234</span></li>
+                                        </ul>
+                                    </div>
+                                    <input type="tel" id="phone" name="phone" required oninvalid="this.setCustomValidity('Please fill out this field.')" oninput="this.setCustomValidity('')" placeholder="55 000 0000" class="w-full px-4 py-3 rounded-xl bg-ivory-100 border border-ivory-300 text-charcoal-900 placeholder:text-charcoal-500/60 focus:outline-none focus:ring-2 focus:ring-jade-900/20 focus:border-jade-900 transition-all text-sm">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="date" class="block text-xs uppercase tracking-wider font-semibold text-charcoal-700 mb-2">Preferred Date</label>
+                                <input type="text" id="date" name="date" lang="en" readonly required placeholder="Select a date..." oninvalid="this.setCustomValidity('Please select a date.')" oninput="this.setCustomValidity('')" class="w-full px-4 py-3 rounded-xl bg-ivory-100 border border-ivory-300 text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-jade-900/20 focus:border-jade-900 transition-all text-sm cursor-pointer">
+                            </div>
+                            <div>
+                                <label for="time" class="block text-xs uppercase tracking-wider font-semibold text-charcoal-700 mb-2">Preferred Time</label>
+                                <select id="time" name="time" required oninvalid="this.setCustomValidity('Please select a time slot.')" oninput="this.setCustomValidity('')" class="w-full px-4 py-3 rounded-xl bg-ivory-100 border border-ivory-300 text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-jade-900/20 focus:border-jade-900 transition-all text-sm">
+                                    <option value="">Select time slot...</option>
+                                    <option value="Morning (9:00 AM – 12:00 PM)">Morning (9:00 AM – 12:00 PM)</option>
+                                    <option value="Afternoon (12:00 PM – 4:00 PM)">Afternoon (12:00 PM – 4:00 PM)</option>
+                                    <option value="Evening (4:00 PM – 8:00 PM)">Evening (4:00 PM – 8:00 PM)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="notes" class="block text-xs uppercase tracking-wider font-semibold text-charcoal-700 mb-2">Notes (Optional)</label>
+                            <textarea id="notes" name="notes" rows="3" placeholder="Tell us briefly about your goals or areas of discomfort..." class="w-full px-4 py-3 rounded-xl bg-ivory-100 border border-ivory-300 text-charcoal-900 placeholder:text-charcoal-500/60 focus:outline-none focus:ring-2 focus:ring-jade-900/20 focus:border-jade-900 transition-all text-sm resize-none"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-fancy btn-with-glow w-full py-4 rounded-2xl text-sm sm:text-base shadow-2xl">
+                            Continue to WhatsApp Confirmation
+                            <i data-lucide="calendar-check" class="w-4 h-4 text-white"></i>
+                        </button>
+                    </form>
+
+                    <!-- Confirmation Message Box -->
+                    <div id="booking-confirmation" class="hidden text-center py-8 px-4 space-y-5">
+                        <div class="w-16 h-16 rounded-full bg-jade-100 text-jade-900 flex items-center justify-center mx-auto">
+                            <i data-lucide="check-circle-2" class="w-9 h-9"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl text-jade-950 font-medium">Request Ready</h3>
+                        <p id="confirmation-details" class="text-charcoal-700 text-sm sm:text-base max-w-md mx-auto leading-relaxed"></p>
+                        <div class="flex flex-col sm:flex-row justify-center gap-3 pt-2">
+                            <a id="wa-confirm-link" href="#" target="_blank" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#25D366] text-white text-sm font-semibold hover:opacity-95 transition-opacity">
+                                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                Send on WhatsApp Now
+                            </a>
+                            <button type="button" id="reset-booking-btn" class="px-6 py-3.5 rounded-full border border-jade-900/30 text-jade-900 text-sm font-medium hover:bg-ivory-200 transition-colors">
+                                Edit Request
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DEDICATED LOCATION SECTION ==================== -->
+    <section id="location" class="py-20 lg:py-28 bg-ivory-100 border-t border-ivory-200 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                <span class="text-xs uppercase tracking-[0.22em] text-gold-600 font-semibold">Visit Our Clinic</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-jade-950 mt-3 leading-tight">
+                    Our Location in Dubai
+                </h2>
+                <p class="text-charcoal-700 mt-4 text-base sm:text-lg leading-relaxed">
+                    Find us easily at <strong class="font-semibold text-jade-900">Shop 08-09, D04, China Cluster, International City, Dubai</strong>.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-stretch reveal delay-100">
+                <!-- Left: Clinic Facade Image Card -->
+                <div class="lg:col-span-6 flex flex-col">
+                    <div class="relative rounded-3xl overflow-hidden border-2 border-gold-400/35 shadow-soft bg-jade-900 h-full min-h-[320px] group">
+                        <img
+                            src="https://i.ibb.co/3yCkpNjG/Fa-ade-lumineuse-du-centre-d-acupuncture-Huaqiao.png"
+                            alt="Façade lumineuse du centre d'acupuncture Huaqiao"
+                            referrerpolicy="no-referrer"
+                            loading="lazy"
+                            decoding="async"
+                            class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                            onerror="this.onerror=null; this.src='https://placehold.co/900x650/16352C/D4B97E?text=Hua+Qiao+Acupuncture+Center';"
+                        >
+                        <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-jade-950/90 via-jade-950/45 to-transparent p-6">
+                            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/20 backdrop-blur-sm border border-gold-400/40 text-gold-300 text-xs font-semibold tracking-wide mb-2">
+                                <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+                                Shop 08-09, D04 • China Cluster
+                            </div>
+                            <p class="font-serif text-xl text-ivory-50 font-medium">Hua Qiao Acupuncture Center</p>
+                            <p class="text-xs sm:text-sm text-ivory-200/85 mt-1">Open Daily • 9:00 AM – 8:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Find Us on Google Maps Card -->
+                <div class="lg:col-span-6 flex flex-col bg-ivory-50 rounded-3xl p-6 sm:p-8 border border-ivory-200 shadow-card">
+                    <div class="flex items-center justify-between gap-4 mb-5">
+                        <div>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-medium text-jade-950">Find Us on Google Maps</h3>
+                            <p class="text-sm text-charcoal-500 mt-1">International City, Dubai - U.A.E</p>
+                        </div>
+                        <a href="https://www.google.com/maps?q=D04+China+Cluster+International+City+Dubai&hl=en" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-jade-900 text-ivory-50 text-xs font-semibold hover:bg-jade-800 transition-colors">
+                            Directions
+                            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden border border-ivory-300 flex-grow min-h-[280px] bg-jade-900">
+                        <iframe
+                            class="w-full h-full min-h-[280px] border-0"
+                            loading="lazy"
+                            allowfullscreen
+                            referrerpolicy="no-referrer-when-downgrade"
+                            src="https://www.google.com/maps?q=D04+China+Cluster+International+City+Dubai&hl=en&output=embed">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== LOCATION MAP & FOOTER SECTION ==================== -->
+    <footer id="contact" class="bg-jade-950 text-ivory-200 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12 pb-12 border-b border-ivory-200/10 items-start">
+                
+                <!-- Column 1: Brand Summary -->
+                <div class="lg:col-span-5 space-y-5">
+                    <a href="#home" class="inline-flex items-center gap-4 group">
+                        <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden bg-jade-900 border-2 border-gold-400/40 shadow-md shrink-0 flex items-center justify-center relative">
+                            <img
+                                src="https://i.ibb.co/fdXBsdmV/Logo-farany-2.png"
+                                alt="Hua Qiao Acupuncture Center Logo"
+                                referrerpolicy="no-referrer"
+                                loading="lazy"
+                                decoding="async"
+                                class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
+                                onerror="this.onerror=null; this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                            >
+                            <div class="hidden w-full h-full flex items-center justify-center text-gold-400">
+                                <svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 3c-2.5 3.5-4 7-4 10a4 4 0 0 0 8 0c0-3-1.5-6.5-4-10z"/>
+                                    <path d="M12 17c-4.5 0-8-2.5-9-6 3 0 5.5 1 7 3"/>
+                                    <path d="M12 17c4.5 0 8-2.5 9-6-3 0-5.5 1-7 3"/>
+                                    <line x1="12" y1="17" x2="12" y2="21"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl font-semibold text-ivory-50 leading-none">Hua Qiao</p>
+                            <p class="text-xs sm:text-sm uppercase tracking-[0.22em] text-gold-400 mt-1.5">Acupuncture Center</p>
+                        </div>
+                    </a>
+                    <p class="text-sm text-ivory-200/75 leading-relaxed max-w-md">
+                        Traditional Chinese Medicine, Acupuncture, Cupping Therapy (Hijama), Herbal Conditioning, and holistic wellness in International City, Dubai.
+                    </p>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="lg:col-span-3 space-y-4">
+                    <h4 class="text-xs uppercase tracking-[0.2em] text-gold-400 font-semibold">Explore</h4>
+                    <ul class="space-y-2.5 text-sm text-ivory-200/80">
+                        <li><a href="#about" class="hover:text-ivory-50 transition-colors">About Us</a></li>
+                        <li><a href="#treatments" class="hover:text-ivory-50 transition-colors">Treatments</a></li>
+                        <li><a href="#testimonials" class="hover:text-ivory-50 transition-colors">Patient Stories</a></li>
+                        <li><a href="#booking" class="hover:text-ivory-50 transition-colors">Book Appointment</a></li>
+                        <li><a href="#location" class="hover:text-ivory-50 transition-colors">Location</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Contact & Hours -->
+                <div class="lg:col-span-4 space-y-4">
+                    <h4 class="text-xs uppercase tracking-[0.2em] text-gold-400 font-semibold">Contact &amp; Hours</h4>
+                    <ul class="space-y-3 text-sm text-ivory-200/85">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                            <span>Shop 08-09, D04, China Cluster<br>International City, Dubai - U.A.E</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="phone" class="w-4 h-4 text-gold-400 shrink-0"></i>
+                            <a href="tel:+971559245661" class="hover:text-ivory-50 transition-colors">+971 55 924 5661</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="mail" class="w-4 h-4 text-gold-400 shrink-0"></i>
+                            <a href="mailto:pyue125@gmail.com" class="hover:text-ivory-50 transition-colors">pyue125@gmail.com</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="clock" class="w-4 h-4 text-gold-400 shrink-0"></i>
+                            <span>Open Daily • 9:00 AM – 8:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Copyright Line -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory-200/60">
+                <p>&copy; <span id="current-year"></span> Hua Qiao Acupuncture Center. All rights reserved.</p>
+                <p>Shop 08-09, D04, China Cluster, International City, Dubai - U.A.E</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Social Action Circles (WhatsApp, Facebook, Instagram) -->
+    <div class="fixed bottom-6 right-5 sm:right-6 z-50 flex flex-col items-center gap-3">
+        <!-- WhatsApp Circle -->
+        <a href="https://wa.me/971559245661?text=Hello%20HuaQiao%20Acupuncture%20Center%2C%20I%20would%20like%20to%20book%20a%20free%20consultation." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp" class="whatsapp-pulse relative w-12 h-12 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-lg hover:scale-110 hover:-translate-y-0.5 transition-all duration-300">
+            <svg class="w-7 h-7 pointer-events-none" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
+                <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+            </svg>
+        </a>
+
+        <!-- Facebook Circle -->
+        <a href="https://www.facebook.com/profile.php?id=61597771145164" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook" class="w-12 h-12 rounded-full bg-[#1877F2] text-white flex items-center justify-center shadow-lg hover:scale-110 hover:-translate-y-0.5 transition-all duration-300">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+        </a>
+
+        <!-- Instagram Circle -->
+        <a href="https://www.instagram.com/huaqiaod04/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" class="w-12 h-12 rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] text-white flex items-center justify-center shadow-lg hover:scale-110 hover:-translate-y-0.5 transition-all duration-300">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+        </a>
+    </div>
+
+    <!-- ==================== INTERACTIVE SCRIPTS ==================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
+
+            // Scroll Progress Bar & Navbar Elevation
+            const progressBar = document.getElementById('scroll-progress');
+            const navbar = document.getElementById('navbar');
+
+            window.addEventListener('scroll', () => {
+                const scrollTop = window.scrollY;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+                if (progressBar) {
+                    progressBar.style.width = `${progress}%`;
+                }
+                if (navbar) {
+                    navbar.classList.toggle('scrolled', scrollTop > 40);
+                }
+            }, { passive: true });
+
+            // Mobile Menu Toggle Logic
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const openIcon = document.getElementById('menu-icon-open');
+            const closeIcon = document.getElementById('menu-icon-close');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            function toggleMenu() {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                mobileMenu.classList.toggle('hidden');
+                openIcon.classList.toggle('hidden', isHidden);
+                closeIcon.classList.toggle('hidden', !isHidden);
+            }
+
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', toggleMenu);
+            }
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        toggleMenu();
+                    }
+                });
+            });
+
+            // Scroll Reveal Animation with IntersectionObserver
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12,
+                rootMargin: '0px 0px -40px 0px'
+            });
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // Booking Form & Elements
+            const form = document.getElementById('appointment-form');
+            const confirmation = document.getElementById('booking-confirmation');
+            const details = document.getElementById('confirmation-details');
+            const waLink = document.getElementById('wa-confirm-link');
+            const resetBtn = document.getElementById('reset-booking-btn');
+            const dateInput = document.getElementById('date');
+
+            // Prevent booking a date earlier than today & initialize English calendar
+            if (dateInput) {
+                const today = new Date();
+                const yyyy = today.getFullYear();
+                const mm = String(today.getMonth() + 1).padStart(2, '0');
+                const dd = String(today.getDate()).padStart(2, '0');
+                const todayStr = `${yyyy}-${mm}-${dd}`;
+                if (window.flatpickr) {
+                    flatpickr(dateInput, {
+                        locale: 'default',
+                        dateFormat: 'Y-m-d',
+                        altInput: true,
+                        altFormat: 'F j, Y',
+                        minDate: 'today',
+                        defaultDate: todayStr,
+                        disableMobile: true
+                    });
+                } else {
+                    dateInput.setAttribute('min', todayStr);
+                    if (!dateInput.value || dateInput.value < todayStr) {
+                        dateInput.value = todayStr;
+                    }
+                }
+            }
+
+            // Custom Country Flag + Dial Code Picker Logic
+            const pickerBtn = document.getElementById('country-picker-btn');
+            const pickerList = document.getElementById('country-picker-list');
+            const hiddenCode = document.getElementById('country-code');
+            const selectedFlag = document.getElementById('selected-flag-img');
+            const selectedCode = document.getElementById('selected-dial-code');
+
+            if (pickerBtn && pickerList && hiddenCode) {
+                pickerBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const isHidden = pickerList.classList.toggle('hidden');
+                    pickerBtn.setAttribute('aria-expanded', String(!isHidden));
+                });
+
+                pickerList.querySelectorAll('.country-option').forEach(option => {
+                    option.addEventListener('click', () => {
+                        const iso = option.getAttribute('data-iso');
+                        const code = option.getAttribute('data-code');
+                        hiddenCode.value = code;
+                        selectedFlag.src = `https://flagcdn.com/w20/${iso}.png`;
+                        selectedCode.textContent = code;
+                        pickerList.classList.add('hidden');
+                        pickerBtn.setAttribute('aria-expanded', 'false');
+                    });
+                });
+
+                document.addEventListener('click', (e) => {
+                    if (!e.target.closest('#country-picker')) {
+                        pickerList.classList.add('hidden');
+                        pickerBtn.setAttribute('aria-expanded', 'false');
+                    }
+                });
+            }
+
+            if (resetBtn) {
+                resetBtn.addEventListener('click', () => {
+                    form.reset();
+                    confirmation.classList.add('hidden');
+                    form.classList.remove('hidden');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
